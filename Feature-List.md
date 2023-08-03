@@ -36,5 +36,5 @@ Clonebnb, an Airbnb clone, is an online marketplace that allows users to find sh
 
 ## 7. Production README [08/24/23 ~ 1 day]
 
-- BONUS: Experiences
-- BONUS: User/Host profiles
+### - BONUS: Experiences
+### - BONUS: User/Host profiles
