@@ -1,6 +1,8 @@
 Welcome to the Clonebnb wiki!
 
-# Clonebnb Design Documents
+#Clonebnb Proposal
+
+## Clonebnb Design Documents
 
 - [Features List](https://github.com/elliotchang126/Clonebnb/wiki/Feature-List)
 - [Schema](https://github.com/elliotchang126/Clonebnb/wiki/Schema)
