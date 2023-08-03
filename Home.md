@@ -1,6 +1,6 @@
 Welcome to the Clonebnb wiki!
 
-#Clonebnb Proposal
+# Clonebnb Proposal
 
 ## Clonebnb Design Documents
 
