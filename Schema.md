@@ -29,7 +29,7 @@
 | ```city```        |   string  | not null                       |
 | ```state```       |   string  | not null                       |
 | ```country```     |   string  | not null                       |
-| ```zip code```    |   string  | not null                       |
+| ```zip_code```    |   string  | not null                       |
 | ```title```       |   string  | not null                       |
 | ```description``` |   string  | not null                       |
 | ```bedrooms```    |  integer  | not null                       |
