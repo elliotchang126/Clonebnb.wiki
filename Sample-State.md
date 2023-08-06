@@ -105,7 +105,8 @@
         }
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: true/false
     },
     errors: {
         login: ["Invalid username/password"],
