@@ -1,1 +1,20 @@
-Frontend routes and components go here!
+- `/`
+  - `Nav`
+  - `TypeFilter`
+  - `ListingIndex`
+  - `Footer`
+- `login`
+  - `UserForm`
+- `signup`
+  - `UserForm`
+- `listings/:listingId`
+  - `ListingSummary`
+  - `ListingPhotos`
+  - `ListingDetails`
+    - `ReservationForm`
+  - `Reviews`
+    - `ReviewForm`
+  - `GoogleMapsLocation`
+- `/users/:userId`
+  - `Trips`
+
