@@ -11,7 +11,7 @@ Clonebnb, an Airbnb clone, is an online marketplace that allows users to find sh
 - Users can login to a demo account
 - Certain features cannot be accessed unless logged in (create/book/review listing)
 
-## 3. Listings [08/14/23 ~ 3 days]
+## 3. Listings [08/14/23 ~ 3/4 days]
 - Users will be able to view all listings (index page)
 - Users will be able to view an individual listing (show page)
 - A listing shows the following:
@@ -25,7 +25,7 @@ Clonebnb, an Airbnb clone, is an online marketplace that allows users to find sh
 - Logged in users will be able to reserve a listing for available dates
 - Users can modify their existing reservations
 
-## 5. Locations [08/19/23 ~ 3 days]
+## 5. Locations [08/19/23 ~ 2/3 days]
 - Map is displayed and centered on an individual listing (Google Maps API)
 - Map should be movable
 
