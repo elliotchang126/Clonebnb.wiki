@@ -1,4 +1,4 @@
-- `/`
+- `/` [root]
   - `Nav`
   - `TypeFilter`
   - `ListingIndex`
