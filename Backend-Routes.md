@@ -13,7 +13,7 @@
 
 ## `listings`
  - `GET /api/listings` - returns all listings (index)
- - `GET /api/listings/:id` - returns an individual listing (show)
+ - `GET /api/listings/:id` - returns an individual listing (show). Includes reservations/create reservation & reviews/create new review
 
 ## `reservations`
  - `POST /api/listings/:listing_id/reservations` - create a new reservation
@@ -23,8 +23,6 @@
  - `DELETE /api/reservations/:id` - removes an existing reservation for the current user
 
 ## `reviews`
- - `GET /api/listings/:id/reviews` - returns all reviews for an individual listing
- - `POST /api/listing/:id/reviews` - creates a new review for an individual listing
  - `PATCH /api/reviews/:id` - updates an existing review
  - `DELETE /api/reviews/:id` - deletes an existing review
 
