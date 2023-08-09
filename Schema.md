@@ -71,7 +71,6 @@
 | ```id```            |   bigint  | not null, primary key          |
 | ```listing_id```    |   bigint  | not null, indexed, foreign key |
 | ```user_id```       |   bigint  | not null, indexed, foreign key |
-| ```rating```        |   float   | not null                       |
 | ```cleanliness```   |  integer  | not null                       |
 | ```communication``` |  integer  | not null                       |
 | ```check_in```      |  integer  | not null                       |
@@ -86,5 +85,5 @@
 - ```user_id``` references ```users```
 - ```belongs_to :location```
 - ```belongs_to :user```
-- ```rating``` is an aggregate of ```cleanliness```, ```communication```, ```check_in```, ```accuracy```, ```location``` and ```value```
+- ```rating``` is not listed but is an aggregate of ```cleanliness```, ```communication```, ```check_in```, ```accuracy```, ```location``` and ```value```
 
