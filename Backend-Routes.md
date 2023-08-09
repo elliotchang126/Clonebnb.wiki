@@ -23,7 +23,7 @@
  - `DELETE /api/reservations/:id` - removes an existing reservation
 
 ## `reviews`
- - `GET /api/listings/id/reviews` - returns all reviews for an individual listing
+ - `GET /api/listings/:id/reviews` - returns all reviews for an individual listing
  - `POST /api/listing/:id/reviews` - creates a new review for an individual listing
  - `GET /api/reviews/:id` - returns an individual review
  - `PATCH /api/reviews/:id` - updates an existing review
