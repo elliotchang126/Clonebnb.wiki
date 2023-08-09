@@ -16,7 +16,6 @@
  - `GET /api/listings/:id` - returns an individual listing (show). Includes reservations/create reservation & reviews/create new review
 
 ## `reservations`
- - `POST /api/listings/:listing_id/reservations` - create a new reservation
  - `GET /api/reservations` - returns all reservations for the current user
  - `GET /api/reservations/:id` - returns an individual reservation
  - `PATCH /api/reservations/:id` - update an existing reservation
