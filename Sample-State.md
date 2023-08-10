@@ -21,7 +21,7 @@
                 lastName: "bryant"
             }
         },
-        locations: {
+        listings: {
             1: {
                 id: 1,
                 userId: 1,
