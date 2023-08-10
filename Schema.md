@@ -18,7 +18,7 @@
 - ```has_many :reservations```
 - ```has_many :reviews```
 
-## ```locations```
+## ```listings```
 
 | Column Name       | Data Type | Details                        |
 |-------------------|:---------:|--------------------------------|
@@ -59,7 +59,7 @@
 | ```created_at``` |  datetime | not null                       |
 | ```updated_at``` |  datetime | not null                       |
 
-- ```listing_id``` references ```locations```
+- ```listing_id``` references ```listings```
 - ```user_id``` references ```users```
 - ```belongs_to :listing```
 - ```belongs_to :user```
@@ -81,7 +81,7 @@
 | ```created_at```    |  datetime | not null                       |
 | ```updated_at```    |  datetime | not null                       |
 
-- ```listing_id``` references ```locations```
+- ```listing_id``` references ```listings```
 - ```user_id``` references ```users```
 - ```belongs_to :location```
 - ```belongs_to :user```
