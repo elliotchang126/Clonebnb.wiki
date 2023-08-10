@@ -5,8 +5,8 @@
             1: {
                 id: 1,
                 email: "demo@clonebnb.com",
-                firstName: "Demo",
-                lastName: "User" 
+                firstName: "demo",
+                lastName: "user" 
             },
             2: {
                 id: 2,
