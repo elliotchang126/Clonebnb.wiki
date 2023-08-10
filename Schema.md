@@ -83,7 +83,7 @@
 
 - ```listing_id``` references ```listings```
 - ```user_id``` references ```users```
-- ```belongs_to :location```
+- ```belongs_to :listing```
 - ```belongs_to :user```
 - ```rating``` is not listed but is an aggregate of ```cleanliness```, ```communication```, ```check_in```, ```accuracy```, ```location``` and ```value```
 
