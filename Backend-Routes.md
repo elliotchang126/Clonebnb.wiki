@@ -17,8 +17,8 @@
 
 ## `reservations`
  - `GET /api/reservations` - returns all reservations for the current user
- - `GET /api/reservations/:id` - returns an individual reservation
  - `POST /api/reservations` - create a new reservation
+ - `GET /api/reservations/:id` - returns an individual reservation
  - `PATCH /api/reservations/:id` - update an existing reservation
  - `DELETE /api/reservations/:id` - removes an existing reservation for the current user
 
