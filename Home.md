@@ -2,7 +2,7 @@ Welcome to the Clonebnb wiki!
 
 # Clonebnb Proposal
 
-##[LIVE]()
+## [LIVE]()
 
 ## Clonebnb Design Documents
 
