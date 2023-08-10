@@ -3,9 +3,9 @@
   - `TypeFilter`
   - `ListingIndex`
   - `Footer`
-- `login`
+- `login` [modal, not sure where to place]
   - `UserForm`
-- `signup`
+- `signup` [modal, not sure where to place]
   - `UserForm`
 - `listings/:listingId`
   - `ListingSummary`
